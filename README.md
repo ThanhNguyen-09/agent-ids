@@ -238,7 +238,7 @@ docker run --rm --gpus all nvidia/cuda:12.0.0-base-ubuntu22.04 nvidia-smi
 ## Step 3 — Clone and configure the project
 
 ```bash
-git clone https://github.com/nguyennt-fpt/agent-ids.git agent-ids
+git clone https://github.com/ThanhNguyen-09/agent-ids.git agent-ids
 cd agent-ids
 ```
 
